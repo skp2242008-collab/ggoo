@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>My Principles</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Poppins', sans-serif;
+      background: #2c91ac;
+      color: #333;
+    }
+
+    .container {
+      display: flex;
+      max-width: 1200px;
+      margin: 50px auto;
+      box-shadow: 0 15px 30px rgba(0, 0, 0, 0.15);
+      border-radius: 14px;
+      overflow: hidden;
+    }
+
+    .img-vertical {
+      width: 280px;
+      background: linear-gradient(180deg, #fcb045c3, #e5a9a9, #d6aef18c); /* Bright Hero Cover 🌈 */
+      display: flex;
+      justify-content: center;
+      color: rgb(237, 198, 198);
+      writing-mode: vertical-rl;
+      text-orientation: mixed;
+      font-size: 18px;
+      font-style: italic;
+      padding: 10px;
+    }
+
+    .sidebar {
+      width: 220px;
+      background: linear-gradient(180deg, #0f2027, #203a43, #2c5364);
+      color: white;
+      padding: 30px 20px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+
+    .sidebar h2 {
+      font-size: 24px;
+      margin-bottom: 30px;
+      font-weight: 600;
+    }
+
+    .sidebar a {
+      display: block;
+      margin-bottom: 15px;
+      color: white;
+      text-decoration: none;
+      padding: 8px 12px;
+      border-radius: 6px;
+      transition: background 0.3s ease;
+    }
+
+    .sidebar a:hover {
+      background: rgba(255, 255, 255, 0.2);
+    }
+
+    .edit {
+      margin-top: 20px;
+      font-size: 14px;
+      text-align: center;
+      background: rgba(255, 255, 255, 0.084);
+      color: #2c5364;
+      padding: 8px 12px;
+      border-radius: 6px;
+      text-decoration: none;
+      font-weight: 600;
+      transition: background 0.3s ease;
+    }
+
+    .edit:hover {
+      background:#2c5364;
+    }
+
+    .content {
+      flex-grow: 1;
+      background: white;
+      padding: 30px;
+    }
+
+    .content h2 {
+      font-size: 26px;
+      margin-bottom: 20px;
+      color: #2c5364;
+    }
+
+    .principles {
+      list-style: none;
+      padding-left: 0;
+    }
+
+    .principles li {
+      margin-bottom: 12px;
+      font-size: 16px;
+      line-height: 1.6;
+    }
+
+    @media (max-width: 900px) {
+      .container {
+        flex-direction: column;
+      }
+
+      .img-vertical {
+        writing-mode: horizontal-tb;
+        width: 100%;
+        height: 190px;
+      }
+
+      .sidebar {
+        flex-direction: row;
+        flex-wrap: wrap;
+        justify-content: space-around;
+        width: 100%;
+      }
+
+      .content {
+        padding: 20px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="img-vertical">
+      <img src="ghj.png" alt="hello" style="max-width: 100%; height: auto;">
+    </div>
+
+    <div class="sidebar">
+      <div>
+        <h2>Practice</h2>
+        <a href="#">Home</a>
+        <a href="#">Goal</a>
+        <a href="#">Affirmation</a>
+        <a href="#">Story</a>
+        <a href="#">Peace</a>
+        <a href="#" class="edit">✎ Edit</a>
+      </div>
+      <a href="#" class="login">Login</a>
+    </div>
+
+    <div class="content">
+      <h2>My Principles</h2>
+      <ul class="principles">
+        <li>🔋 Save energy for future</li>
+        <li>⏳ Use time wisely</li>
+        <li>🌿 Get fresh every time</li>
+        <li>⏱️ 5-minute learning, then recalling</li>
+        <li>🔥 Stay hungry, stay motivated</li>
+        <li>🎯 Consistency makes mastery</li>
+        <li>🧠 Mind is like a sponge</li>
+        <li>💧 Heart is like water</li>
+        <li>🏃 Pay attention to fitness</li>
+      </ul>
+    </div>
+  </div>
+</body>
+</html>

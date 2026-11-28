@@ -1,0 +1,822 @@
+<!--HOME Section-->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>My Principles</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Poppins', sans-serif;
+      background: #2c91ac;
+      color: #333;
+    }
+
+    .container {
+      display: flex;
+      max-width: 1200px;
+      margin: 50px auto;
+      box-shadow: 0 15px 30px rgba(0, 0, 0, 0.15);
+      border-radius: 14px;
+      overflow: hidden;
+    }
+
+    .img-vertical {
+      width: 280px;
+      background: linear-gradient(180deg, #fcb045c3, #e5a9a9, #d6aef18c); /* Bright Hero Cover 🌈 */
+      display: flex;
+      justify-content: center;
+      color: rgb(237, 198, 198);
+      writing-mode: vertical-rl;
+      text-orientation: mixed;
+      font-size: 18px;
+      font-style: italic;
+      padding: 10px;
+    }
+
+    .sidebar {
+      width: 220px;
+      background: linear-gradient(180deg, #0f2027, #203a43, #2c5364);
+      color: white;
+      padding: 30px 20px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+
+    .sidebar h2 {
+      font-size: 24px;
+      margin-bottom: 30px;
+      font-weight: 600;
+    }
+
+    .sidebar a {
+      display: block;
+      margin-bottom: 15px;
+      color: white;
+      text-decoration: none;
+      padding: 8px 12px;
+      border-radius: 6px;
+      transition: background 0.3s ease;
+    }
+
+    .sidebar a:hover {
+      background: rgba(255, 255, 255, 0.2);
+    }
+
+    .edit {
+      margin-top: 20px;
+      font-size: 14px;
+      text-align: center;
+      background: rgba(255, 255, 255, 0.084);
+      color: #2c5364;
+      padding: 8px 12px;
+      border-radius: 6px;
+      text-decoration: none;
+      font-weight: 600;
+      transition: background 0.3s ease;
+    }
+
+    .edit:hover {
+      background:#2c5364;
+    }
+
+    .content {
+      flex-grow: 1;
+      background: white;
+      padding: 30px;
+    }
+
+    .content h2 {
+      font-size: 26px;
+      margin-bottom: 20px;
+      color: #2c5364;
+    }
+
+    .principles {
+      list-style: none;
+      padding-left: 0;
+    }
+
+    .principles li {
+      margin-bottom: 12px;
+      font-size: 16px;
+      line-height: 1.6;
+    }
+
+    @media (max-width: 900px) {
+      .container {
+        flex-direction: column;
+      }
+
+      .img-vertical {
+        writing-mode: horizontal-tb;
+        width: 100%;
+        height: 190px;
+      }
+
+      .sidebar {
+        flex-direction: row;
+        flex-wrap: wrap;
+        justify-content: space-around;
+        width: 100%;
+      }
+
+      .content {
+        padding: 20px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="img-vertical">
+      <img src="ghj.png" alt="hello" style="max-width: 100%; height: auto;">
+    </div>
+
+    <div class="sidebar">
+      <div>
+        <h2>Practice</h2>
+        <a href="#">Home</a>
+        <a href="#">Goal</a>
+        <a href="#">Affirmation</a>
+        <a href="#">Benifits</a>
+        <a href="#">Peace</a>
+        <a href="#" class="edit">✎ Edit</a>
+      </div>
+      <a href="#" class="login">Login</a>
+    </div>
+
+    <div class="content">
+      <h2>My Principles</h2>
+      <ul class="principles">
+        <li>🔋 Save energy for future</li>
+        <li>⏳ Use time wisely</li>
+        <li>🌿 Get fresh every time</li>
+        <li>⏱️ 5-minute learning, then recalling</li>
+        <li>🔥 Stay hungry, stay motivated</li>
+        <li>🎯 Consistency makes mastery</li>
+        <li>🧠 Mind is like a sponge</li>
+        <li>💧 Heart is like water</li>
+        <li>🏃 Pay attention to fitness</li>
+      </ul>
+    </div>
+  </div>
+</body>
+</html>
+<!--Goal section-->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Goal Section</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Poppins', sans-serif;
+      background: #f2f6fb;
+    }
+
+    .container {
+      display: flex;
+      max-width: 1200px;
+      margin: 40px auto;
+      box-shadow: 0 12px 28px rgba(0, 0, 0, 0.15);
+      border-radius: 14px;
+      overflow: hidden;
+    }
+
+    .img-vertical {
+      width: 180px;
+      background: linear-gradient(180deg, #fcb045, #fd1d1d, #833ab4);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: white;
+      writing-mode: vertical-rl;
+      text-orientation: mixed;
+      font-size: 18px;
+      font-style: italic;
+      padding: 10px;
+      font-weight: bold;
+    }
+
+    .sidebar {
+      width: 220px;
+      background: linear-gradient(180deg, #0f2027, #203a43, #2c5364);
+      color: white;
+      padding: 30px 20px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+
+    .sidebar h2 {
+      font-size: 24px;
+      margin-bottom: 30px;
+    }
+
+    .sidebar a {
+      display: block;
+      margin-bottom: 15px;
+      color: white;
+      text-decoration: none;
+      padding: 8px 12px;
+      border-radius: 6px;
+      transition: background 0.3s ease;
+    }
+
+    .sidebar a:hover {
+      background: rgba(255, 255, 255, 0.2);
+    }
+
+    .edit, .login {
+      margin-top: 20px;
+      font-size: 14px;
+      text-align: center;
+      background: white;
+      color: #2c5364;
+      padding: 8px 12px;
+      border-radius: 6px;
+      text-decoration: none;
+      font-weight: 600;
+    }
+
+    .edit:hover, .login:hover {
+      background: #dfefff;
+    }
+
+    .content {
+      flex-grow: 1;
+      padding: 40px;
+      background: white;
+      position: relative;
+    }
+
+    .content h2 {
+      font-size: 28px;
+      margin-bottom: 30px;
+      color: #2c5364;
+    }
+
+    .card-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 30px;
+    }
+
+    .goal-card {
+      position: relative;
+      background-size: cover;
+      background-position: center;
+      height: 200px;
+      border-radius: 12px;
+      box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+      overflow: hidden;
+      display: flex;
+      align-items: flex-end;
+      justify-content: center;
+      color: white;
+      padding: 20px;
+      font-size: 18px;
+      font-weight: 600;
+      text-shadow: 1px 1px 4px rgba(0,0,0,0.5);
+      transition: transform 0.3s ease;
+    }
+
+    .goal-card:hover {
+      transform: scale(1.03);
+    }
+
+    /* Dummy Backgrounds */
+    .card1 { background-image: url('https://source.unsplash.com/random/400x200?goal'); }
+    .card2 { background-image: url('https://source.unsplash.com/random/400x200?success'); }
+    .card3 { background-image: url('https://source.unsplash.com/random/400x200?focus'); }
+    .card4 { background-image: url('https://source.unsplash.com/random/400x200?growth'); }
+
+    /* Center Circle */
+    .zebra-circle {
+      position: absolute;
+      top: 50%;
+      left: 50%;
+      width: 80px;
+      height: 80px;
+      transform: translate(-50%, -50%);
+      border-radius: 50%;
+      background: repeating-conic-gradient(#000 0deg 20deg, #fff 20deg 40deg);
+      border: 4px solid #2c5364;
+      z-index: 5;
+    }
+
+    @media (max-width: 900px) {
+      .container {
+        flex-direction: column;
+      }
+
+      .img-vertical {
+        writing-mode: horizontal-tb;
+        width: 100%;
+        height: 100px;
+      }
+
+      .sidebar {
+        width: 100%;
+        flex-direction: row;
+        flex-wrap: wrap;
+        justify-content: space-around;
+      }
+
+      .content {
+        padding: 20px;
+      }
+
+      .card-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .zebra-circle {
+        width: 60px;
+        height: 60px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="img-vertical">
+      &lt;img&gt; section
+    </div>
+
+    <div class="sidebar">
+      <div>
+        <h2>Practice</h2>
+        <a href="#">Home</a>
+        <a href="#">Goal</a>
+        <a href="#">Affirmation</a>
+        <a href="#">Benifits</a>
+        <a href="#">Peace</a>
+        <a href="#" class="edit">✎ Edit</a>
+      </div>
+      <a href="#" class="login">Login</a>
+    </div>
+
+    <div class="content">
+      <h2>Goal</h2>
+      <div class="card-grid">
+        <div class="goal-card card1"><img src="ghj.png" alt="heloooo">1. English</div>
+        <div class="goal-card card2">2. TEXT</div>
+        <div class="goal-card card3">3. TEXT</div>
+        <div class="goal-card card4">4. TEXT</div>
+      </div>
+
+      <!-- Zebra Center Circle -->
+      <div class="zebra-circle"></div>
+    </div>
+  </div>
+</body>
+</html>
+<!--Affermation section-->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Satisfaction Level</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Poppins', sans-serif;
+      background: #fdf8f4;
+    }
+
+    .container {
+      display: flex;
+      max-width: 1200px;
+      margin: 40px auto;
+      box-shadow: 0 12px 28px rgba(0, 0, 0, 0.15);
+      border-radius: 14px;
+      overflow: hidden;
+    }
+
+    .img-vertical {
+      width: 180px;
+      background: linear-gradient(180deg, #fcb045, #fd1d1d, #833ab4);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: white;
+      writing-mode: vertical-rl;
+      text-orientation: mixed;
+      font-size: 18px;
+      font-style: italic;
+      padding: 10px;
+      font-weight: bold;
+    }
+
+    .sidebar {
+      width: 220px;
+      background: linear-gradient(180deg, #0f2027, #203a43, #2c5364);
+      color: white;
+      padding: 30px 20px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+
+    .sidebar h2 {
+      font-size: 24px;
+      margin-bottom: 30px;
+    }
+
+    .sidebar a {
+      display: block;
+      margin-bottom: 15px;
+      color: white;
+      text-decoration: none;
+      padding: 8px 12px;
+      border-radius: 6px;
+      transition: background 0.3s ease;
+    }
+
+    .sidebar a:hover {
+      background: rgba(255, 255, 255, 0.2);
+    }
+
+    .edit, .login {
+      margin-top: 20px;
+      font-size: 14px;
+      text-align: center;
+      background: white;
+      color: #2c5364;
+      padding: 8px 12px;
+      border-radius: 6px;
+      text-decoration: none;
+      font-weight: 600;
+    }
+
+    .edit:hover, .login:hover {
+      background: #dfefff;
+    }
+
+    .content {
+      flex-grow: 1;
+      padding: 50px;
+      background: #fff;
+      text-align: center;
+      position: relative;
+    }
+
+    .content h2 {
+      font-size: 32px;
+      color: #b22222;
+      margin-bottom: 30px;
+    }
+
+    .satisfaction-box {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 20px;
+      max-width: 600px;
+      margin: 0 auto;
+    }
+
+    .box-item {
+      border: 2px solid #b22222;
+      border-radius: 10px;
+      padding: 10px 15px;
+      font-weight: bold;
+      font-size: 16px;
+      color: #b22222;
+      background: #fff7f5;
+    }
+
+    .character-box {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      border: 2px solid #b22222;
+      border-radius: 12px;
+      height: 220px;
+      margin: 20px auto;
+      background: #fff7f5;
+    }
+
+    .pencil-icon {
+      width: 18px;
+      height: 18px;
+      background: #b22222;
+      color: white;
+      border-radius: 4px;
+      font-size: 12px;
+      display: inline-block;
+      text-align: center;
+      line-height: 18px;
+      margin-left: 5px;
+    }
+
+    .switch-mode {
+      background: #b22222;
+      color: white;
+      padding: 12px 28px;
+      border: none;
+      border-radius: 30px;
+      font-size: 16px;
+      margin-top: 30px;
+      cursor: pointer;
+      transition: background 0.3s ease;
+    }
+
+    .switch-mode:hover {
+      background: #951919;
+    }
+
+    @media (max-width: 768px) {
+      .container {
+        flex-direction: column;
+      }
+
+      .img-vertical {
+        writing-mode: horizontal-tb;
+        width: 100%;
+        height: 100px;
+      }
+
+      .sidebar {
+        flex-direction: row;
+        flex-wrap: wrap;
+        justify-content: space-around;
+        width: 100%;
+      }
+
+      .content {
+        padding: 20px;
+      }
+
+      .satisfaction-box {
+        grid-template-columns: 1fr;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="img-vertical">
+      &lt;img&gt; section
+    </div>
+
+    <div class="sidebar">
+      <div>
+        <h2>Practice</h2>
+        <a href="#">Home</a>
+        <a href="#">Goal</a>
+        <a href="#">Affirmation</a>
+        <a href="#">Benifits</a>
+        <a href="#">Peace</a>
+        <a href="#" class="edit">✎ Edit</a>
+      </div>
+      <a href="#" class="login">Login</a>
+    </div>
+
+    <div class="content">
+          <h2>Satisfaction Level</h2>
+      <div class="satisfaction-box">
+        <div class="box-item">Buy food</div>
+        <div class="box-item">Sleep<span class="pencil-icon">✏️</span></div>
+        <div class="box-item">go somewhere</div>
+        <div class="box-item">go for walk<span class="pencil-icon">✏️</span></div>
+        <div class="box-item">open youtube</div>
+        <div class="box-item">Self love<span class="pencil-icon">✏️</span></div>
+        <div class="box-item">Game</div>
+        <div class="box-item">Coding<span class="pencil-icon">✏️</span></div>
+        <div class="box-item">listen song</div>
+        <div class="box-item">hungry<span class="pencil-icon">✏️</span></div>
+        <div class="box-item">Enjoy</div>
+        <div class="box-item">Focus<span class="pencil-icon">✏️</span></div>
+        <div class="box-item">Telivision</div>
+        <div class="box-item">Get fresh<span class="pencil-icon">✏️</span></div>
+      </div>
+</div>
+      <div class="character-box">
+        <!-- You can add illustration SVG or <img> here -->
+        😄
+      </div>
+
+      <button class="switch-mode">Focous Mode</button>
+    </div>
+  </div>
+</body>
+</html>
+<!--Benifits Section-->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Sleep Section</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Poppins', sans-serif;
+      background: #fdf8f4;
+    }
+
+    .container {
+      display: flex;
+      max-width: 1200px;
+      margin: 40px auto;
+      box-shadow: 0 12px 28px rgba(0, 0, 0, 0.15);
+      border-radius: 14px;
+      overflow: hidden;
+    }
+
+    .img-vertical {
+      width: 220px; /* Increased for rectangular feel */
+      background: linear-gradient(180deg, #fcb045, #fd1d1d, #833ab4);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: white;
+      writing-mode: vertical-rl;
+      text-orientation: mixed;
+      font-size: 18px;
+      font-style: italic;
+      padding: 10px;
+      font-weight: bold;
+    }
+
+    .sidebar {
+      width: 220px;
+      background: linear-gradient(180deg, #0f2027, #203a43, #2c5364);
+      color: white;
+      padding: 30px 20px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+
+    .sidebar h2 {
+      font-size: 24px;
+      margin-bottom: 30px;
+    }
+
+    .sidebar a {
+      display: block;
+      margin-bottom: 15px;
+      color: white;
+      text-decoration: none;
+      padding: 8px 12px;
+      border-radius: 6px;
+      transition: background 0.3s ease;
+    }
+
+    .sidebar a:hover {
+      background: rgba(255, 255, 255, 0.2);
+    }
+
+    .edit, .login {
+      margin-top: 20px;
+      font-size: 14px;
+      text-align: center;
+      background: white;
+      color: #2c5364;
+      padding: 8px 12px;
+      border-radius: 6px;
+      text-decoration: none;
+      font-weight: 600;
+    }
+
+    .edit:hover, .login:hover {
+      background: #dfefff;
+    }
+
+    .content {
+      flex-grow: 1;
+      padding: 50px;
+      background: #fff;
+      position: relative;
+    }
+
+    .content h2 {
+      font-size: 30px;
+      color: #b22222;
+      margin-bottom: 20px;
+    }
+
+    .sleep-card {
+      background: #fff4eb;
+      border: 1px solid #f0d5c6;
+      border-radius: 12px;
+      padding: 20px;
+      box-shadow: 0 6px 12px rgba(0,0,0,0.05);
+    }
+
+    .accordion-header {
+      background: #fae1d4;
+      padding: 12px 20px;
+      font-size: 18px;
+      font-weight: 600;
+      border-radius: 8px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 20px;
+    }
+
+    .sleep-info {
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+      font-size: 14px;
+      color: #333;
+    }
+
+    .info-item {
+      background: #fff;
+      padding: 10px 15px;
+      border-left: 4px solid #b22222;
+      border-radius: 6px;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.05);
+    }
+
+    .info-item span {
+      font-weight: bold;
+      margin-right: 5px;
+      color: #b22222;
+    }
+
+    .close-icon {
+      font-size: 20px;
+      color: #b22222;
+      cursor: pointer;
+    }
+
+    @media (max-width: 768px) {
+      .container {
+        flex-direction: column;
+      }
+
+      .img-vertical {
+        writing-mode: horizontal-tb;
+        width: 100%;
+        height: 100px;
+      }
+
+      .sidebar {
+        flex-direction: row;
+        flex-wrap: wrap;
+        justify-content: space-around;
+        width: 100%;
+      }
+
+      .content {
+        padding: 20px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="img-vertical">
+      &lt;img&gt; section
+    </div>
+
+    <div class="sidebar">
+      <div>
+        <h2>Practice</h2>
+        <a href="#">Home</a>
+        <a href="#">Goal</a>
+        <a href="#">Affirmation</a>
+        <a href="#">Story</a>
+        <a href="#">Peace</a>
+        <a href="#" class="edit">✎ Edit</a>
+      </div>
+      <a href="#" class="login">Login</a>
+    </div>
+
+    <div class="content">
+      <h2>Sleep</h2>
+
+      <div class="sleep-card">
+        <div class="accordion-header">
+          Sleep
+          <div class="close-icon">×</div>
+        </div>
+
+        <div class="sleep-info">
+          <div class="info-item"><span>⚠️</span> Eveer ir bitle clders ir pless filter..1is ch wr!de your è dd ant onheyute sh-one!?</div>
+          <div class="info-item"><span>⭐</span> The ritaed local cleesent show this Mearhed forouct’s be sleeps</div>
+          <div class="info-item"><span>⏰</span> Requre is this durttr. list slelethewe hase cpe; thate is your lelpining and best (poperttountion laye threes. you are tagurent.</div>
+          <div class="info-item"><span>➕</span> Lower slour Sleep s teriler yn ther gaal anyet...</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</body>
+</html>

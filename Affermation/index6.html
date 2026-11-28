@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Sleep Section</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Poppins', sans-serif;
+      background: #fdf8f4;
+    }
+
+    .container {
+      display: flex;
+      max-width: 1200px;
+      margin: 40px auto;
+      box-shadow: 0 12px 28px rgba(0, 0, 0, 0.15);
+      border-radius: 14px;
+      overflow: hidden;
+    }
+
+    .img-vertical {
+      width: 220px; /* Increased for rectangular feel */
+      background: linear-gradient(180deg, #fcb045, #fd1d1d, #833ab4);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: white;
+      writing-mode: vertical-rl;
+      text-orientation: mixed;
+      font-size: 18px;
+      font-style: italic;
+      padding: 10px;
+      font-weight: bold;
+    }
+
+    .sidebar {
+      width: 220px;
+      background: linear-gradient(180deg, #0f2027, #203a43, #2c5364);
+      color: white;
+      padding: 30px 20px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+
+    .sidebar h2 {
+      font-size: 24px;
+      margin-bottom: 30px;
+    }
+
+    .sidebar a {
+      display: block;
+      margin-bottom: 15px;
+      color: white;
+      text-decoration: none;
+      padding: 8px 12px;
+      border-radius: 6px;
+      transition: background 0.3s ease;
+    }
+
+    .sidebar a:hover {
+      background: rgba(255, 255, 255, 0.2);
+    }
+
+    .edit, .login {
+      margin-top: 20px;
+      font-size: 14px;
+      text-align: center;
+      background: white;
+      color: #2c5364;
+      padding: 8px 12px;
+      border-radius: 6px;
+      text-decoration: none;
+      font-weight: 600;
+    }
+
+    .edit:hover, .login:hover {
+      background: #dfefff;
+    }
+
+    .content {
+      flex-grow: 1;
+      padding: 50px;
+      background: #fff;
+      position: relative;
+    }
+
+    .content h2 {
+      font-size: 30px;
+      color: #b22222;
+      margin-bottom: 20px;
+    }
+
+    .sleep-card {
+      background: #fff4eb;
+      border: 1px solid #f0d5c6;
+      border-radius: 12px;
+      padding: 20px;
+      box-shadow: 0 6px 12px rgba(0,0,0,0.05);
+    }
+
+    .accordion-header {
+      background: #fae1d4;
+      padding: 12px 20px;
+      font-size: 18px;
+      font-weight: 600;
+      border-radius: 8px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 20px;
+    }
+
+    .sleep-info {
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+      font-size: 14px;
+      color: #333;
+    }
+
+    .info-item {
+      background: #fff;
+      padding: 10px 15px;
+      border-left: 4px solid #b22222;
+      border-radius: 6px;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.05);
+    }
+
+    .info-item span {
+      font-weight: bold;
+      margin-right: 5px;
+      color: #b22222;
+    }
+
+    .close-icon {
+      font-size: 20px;
+      color: #b22222;
+      cursor: pointer;
+    }
+
+    @media (max-width: 768px) {
+      .container {
+        flex-direction: column;
+      }
+
+      .img-vertical {
+        writing-mode: horizontal-tb;
+        width: 100%;
+        height: 100px;
+      }
+
+      .sidebar {
+        flex-direction: row;
+        flex-wrap: wrap;
+        justify-content: space-around;
+        width: 100%;
+      }
+
+      .content {
+        padding: 20px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="img-vertical">
+      &lt;img&gt; section
+    </div>
+
+    <div class="sidebar">
+      <div>
+        <h2>Practice</h2>
+        <a href="#">Home</a>
+        <a href="#">Goal</a>
+        <a href="#">Affirmation</a>
+        <a href="#">Story</a>
+        <a href="#">Peace</a>
+        <a href="#" class="edit">✎ Edit</a>
+      </div>
+      <a href="#" class="login">Login</a>
+    </div>
+
+    <div class="content">
+      <h2>Sleep</h2>
+
+      <div class="sleep-card">
+        <div class="accordion-header">
+          Sleep
+          <div class="close-icon">×</div>
+        </div>
+
+        <div class="sleep-info">
+          <div class="info-item"><span>⚠️</span> Eveer ir bitle clders ir pless filter..1is ch wr!de your è dd ant onheyute sh-one!?</div>
+          <div class="info-item"><span>⭐</span> The ritaed local cleesent show this Mearhed forouct’s be sleeps</div>
+          <div class="info-item"><span>⏰</span> Requre is this durttr. list slelethewe hase cpe; thate is your lelpining and best (poperttountion laye threes. you are tagurent.</div>
+          <div class="info-item"><span>➕</span> Lower slour Sleep s teriler yn ther gaal anyet...</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</body>
+</html>

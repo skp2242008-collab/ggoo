@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Goal Section</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Poppins', sans-serif;
+      background: #f2f6fb;
+    }
+
+    .container {
+      display: flex;
+      max-width: 1200px;
+      margin: 40px auto;
+      box-shadow: 0 12px 28px rgba(0, 0, 0, 0.15);
+      border-radius: 14px;
+      overflow: hidden;
+    }
+
+    .img-vertical {
+      width: 180px;
+      background: linear-gradient(180deg, #fcb045, #fd1d1d, #833ab4);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: white;
+      writing-mode: vertical-rl;
+      text-orientation: mixed;
+      font-size: 18px;
+      font-style: italic;
+      padding: 10px;
+      font-weight: bold;
+    }
+
+    .sidebar {
+      width: 220px;
+      background: linear-gradient(180deg, #0f2027, #203a43, #2c5364);
+      color: white;
+      padding: 30px 20px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+
+    .sidebar h2 {
+      font-size: 24px;
+      margin-bottom: 30px;
+    }
+
+    .sidebar a {
+      display: block;
+      margin-bottom: 15px;
+      color: white;
+      text-decoration: none;
+      padding: 8px 12px;
+      border-radius: 6px;
+      transition: background 0.3s ease;
+    }
+
+    .sidebar a:hover {
+      background: rgba(255, 255, 255, 0.2);
+    }
+
+    .edit, .login {
+      margin-top: 20px;
+      font-size: 14px;
+      text-align: center;
+      background: white;
+      color: #2c5364;
+      padding: 8px 12px;
+      border-radius: 6px;
+      text-decoration: none;
+      font-weight: 600;
+    }
+
+    .edit:hover, .login:hover {
+      background: #dfefff;
+    }
+
+    .content {
+      flex-grow: 1;
+      padding: 40px;
+      background: white;
+      position: relative;
+    }
+
+    .content h2 {
+      font-size: 28px;
+      margin-bottom: 30px;
+      color: #2c5364;
+    }
+
+    .card-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 30px;
+    }
+
+    .goal-card {
+      position: relative;
+      background-size: cover;
+      background-position: center;
+      height: 200px;
+      border-radius: 12px;
+      box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+      overflow: hidden;
+      display: flex;
+      align-items: flex-end;
+      justify-content: center;
+      color: white;
+      padding: 20px;
+      font-size: 18px;
+      font-weight: 600;
+      text-shadow: 1px 1px 4px rgba(0,0,0,0.5);
+      transition: transform 0.3s ease;
+    }
+
+    .goal-card:hover {
+      transform: scale(1.03);
+    }
+
+    /* Dummy Backgrounds */
+    .card1 { background-image: url('https://source.unsplash.com/random/400x200?goal'); }
+    .card2 { background-image: url('https://source.unsplash.com/random/400x200?success'); }
+    .card3 { background-image: url('https://source.unsplash.com/random/400x200?focus'); }
+    .card4 { background-image: url('https://source.unsplash.com/random/400x200?growth'); }
+
+    /* Center Circle */
+    .zebra-circle {
+      position: absolute;
+      top: 50%;
+      left: 50%;
+      width: 80px;
+      height: 80px;
+      transform: translate(-50%, -50%);
+      border-radius: 50%;
+      background: repeating-conic-gradient(#000 0deg 20deg, #fff 20deg 40deg);
+      border: 4px solid #2c5364;
+      z-index: 5;
+    }
+
+    @media (max-width: 900px) {
+      .container {
+        flex-direction: column;
+      }
+
+      .img-vertical {
+        writing-mode: horizontal-tb;
+        width: 100%;
+        height: 100px;
+      }
+
+      .sidebar {
+        width: 100%;
+        flex-direction: row;
+        flex-wrap: wrap;
+        justify-content: space-around;
+      }
+
+      .content {
+        padding: 20px;
+      }
+
+      .card-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .zebra-circle {
+        width: 60px;
+        height: 60px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="img-vertical">
+      &lt;img&gt; section
+    </div>
+
+    <div class="sidebar">
+      <div>
+        <h2>Practice</h2>
+        <a href="#">Home</a>
+        <a href="#">Goal</a>
+        <a href="#">Affirmation</a>
+        <a href="#">Story</a>
+        <a href="#">Peace</a>
+        <a href="#" class="edit">✎ Edit</a>
+      </div>
+      <a href="#" class="login">Login</a>
+    </div>
+
+    <div class="content">
+      <h2>Goal</h2>
+      <div class="card-grid">
+        <div class="goal-card card1"><img src="ghj.png" alt="heloooo">1. English</div>
+        <div class="goal-card card2">2. TEXT</div>
+        <div class="goal-card card3">3. TEXT</div>
+        <div class="goal-card card4">4. TEXT</div>
+      </div>
+
+      <div class="zebra-circle"></div>
+    </div>
+  </div>
+</body>
+</html>
